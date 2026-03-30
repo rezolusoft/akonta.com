@@ -1,2 +1,2 @@
-# akonta.com
-Page de présentation du système de gestion de stock Akonta
+# Rezolustock Landing Page
+The awesome inventory and POS management app landing page
