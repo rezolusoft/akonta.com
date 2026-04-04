@@ -2,9 +2,6 @@
 
 **Rezolustore** est une plateforme de distribution de logiciels édités par **Rezolusoft**, une entreprise béninoise spécialisée dans le développement de solutions numériques sur mesure.
 
-👉 Site officiel : [https://rezolusoft.com](https://rezolusoft.com)
-👉 GitHub : [https://github.com/rezolusoft](https://github.com/rezolusoft)
-
 ## 🚀 À propos
 
 Rezolusoft est une entreprise d’édition et de développement logiciel basée au Bénin, dédiée à la conception de solutions web, mobiles et métiers robustes et évolutives. ([rezolusoft.com][1])
