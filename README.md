@@ -18,7 +18,6 @@ Le Rezolusoft Store est une plateforme web qui permet de :
 * Présenter chaque produit de manière claire et professionnelle
 * Maintenir un catalogue évolutif de solutions
 
-Ce n’est pas un marketplace ouvert, mais un **store propriétaire**, dédié exclusivement aux produits Rezolusoft.
 
 ## 🎯 Vision
 
@@ -28,11 +27,13 @@ Construire un écosystème logiciel indépendant en Afrique, où :
 * la distribution est maîtrisée de bout en bout
 * les utilisateurs accèdent facilement à des outils fiables
 
-L’objectif à long terme est de faire du Rezolusoft Store une **vitrine technologique** des solutions développées par l’entreprise.
+L’objectif à long terme est de faire du Rezolusoft Store un espace d'expression de l'art du logiciel africain et mondial permettant notamment aux créateurs de vivre dignement de leurs produits logiciels.
 
 ## 🧩 Ce que proposera la plateforme
 
 * Pages dédiées pour chaque logiciel
+* Profil dédié pour chaque editeur de logiciel
+* Possiblité de collecter des dons ou de mettre des logiciels payants et ou avec achat interne sans pub intrusive
 * Téléchargement direct
 * Informations détaillées (fonctionnalités, versions, etc.)
 * Suivi des évolutions des produits
